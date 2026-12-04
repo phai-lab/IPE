@@ -1,0 +1,278 @@
+{
+ "1": {
+  "name": "Animal skin",
+  "density": 930.0,
+  "friction": 0.35,
+  "stiffness": 224000000.0
+ },
+ "2": {
+  "name": "Bone/teeth/horn",
+  "density": 1850.0,
+  "friction": 0.4,
+  "stiffness": 18000000000.0
+ },
+ "3": {
+  "name": "Brickwork",
+  "density": 2000.0,
+  "friction": 0.6,
+  "stiffness": 22400000000.0
+ },
+ "4": {
+  "name": "Cardboard",
+  "density": 700.0,
+  "friction": 0.2,
+  "stiffness": 300000000.0
+ },
+ "5": {
+  "name": "Carpet/rug",
+  "density": 250.0,
+  "friction": 0.3,
+  "stiffness": 100000.0
+ },
+ "6": {
+  "name": "Ceiling tile",
+  "density": 300.0,
+  "friction": 0.4,
+  "stiffness": 100000000.0
+ },
+ "7": {
+  "name": "Ceramic",
+  "density": 2500.0,
+  "friction": 0.6,
+  "stiffness": 83900000000.0
+ },
+ "8": {
+  "name": "Chalkboard/blackboard",
+  "density": 2750.0,
+  "friction": 0.3,
+  "stiffness": 12000000000.0
+ },
+ "10": {
+  "name": "Concrete",
+  "density": 2400.0,
+  "friction": 0.62,
+  "stiffness": 30800000000.0
+ },
+ "11": {
+  "name": "Cork/corkboard",
+  "density": 180.0,
+  "friction": 0.5,
+  "stiffness": 25500000.0
+ },
+ "12": {
+  "name": "Engineered stone",
+  "density": 2750.0,
+  "friction": 0.3,
+  "stiffness": 12000000000.0
+ },
+ "13": {
+  "name": "Fabric/cloth",
+  "density": 400.0,
+  "friction": 0.3,
+  "stiffness": 50000.0
+ },
+ "16": {
+  "name": "Foliage",
+  "density": 700.0,
+  "friction": 0.4,
+  "stiffness": 10000000.0
+ },
+ "17": {
+  "name": "Food",
+  "density": 1000.0,
+  "friction": 0.4,
+  "stiffness": 100000.0
+ },
+ "18": {
+  "name": "Fur",
+  "density": 100.0,
+  "friction": 0.3,
+  "stiffness": 10000.0
+ },
+ "19": {
+  "name": "Gemstone/quartz",
+  "density": 2650.0,
+  "friction": 0.39,
+  "stiffness": 70000000000.0
+ },
+ "20": {
+  "name": "Glass",
+  "density": 2465.0,
+  "friction": 0.6,
+  "stiffness": 70000000000.0
+ },
+ "21": {
+  "name": "Hair",
+  "density": 100.0,
+  "friction": 0.3,
+  "stiffness": 10000.0
+ },
+ "23": {
+  "name": "Ice",
+  "density": 917.0,
+  "friction": 0.05,
+  "stiffness": 9000000000.0
+ },
+ "24": {
+  "name": "Leather",
+  "density": 930.0,
+  "friction": 0.35,
+  "stiffness": 224000000.0
+ },
+ "26": {
+  "name": "Metal",
+  "density": 7850.0,
+  "friction": 0.4,
+  "stiffness": 207000000000.0
+ },
+ "27": {
+  "name": "Mirror",
+  "density": 2465.0,
+  "friction": 0.6,
+  "stiffness": 70000000000.0
+ },
+ "29": {
+  "name": "Paint/plaster/enamel",
+  "density": 1100.0,
+  "friction": 0.4,
+  "stiffness": 3000000000.0
+ },
+ "30": {
+  "name": "Paper",
+  "density": 925.0,
+  "friction": 0.2,
+  "stiffness": 3000000000.0
+ },
+ "32": {
+  "name": "Photograph/painting",
+  "density": 925.0,
+  "friction": 0.2,
+  "stiffness": 3000000000.0
+ },
+ "33": {
+  "name": "Plastic, clear",
+  "density": 1190.0,
+  "friction": 0.45,
+  "stiffness": 2920000000.0
+ },
+ "34": {
+  "name": "Plastic, non-clear",
+  "density": 1175.0,
+  "friction": 0.325,
+  "stiffness": 2210000000.0
+ },
+ "35": {
+  "name": "Rubber/latex",
+  "density": 925.0,
+  "friction": 0.68,
+  "stiffness": 1940000.0
+ },
+ "36": {
+  "name": "Sand",
+  "density": 1600.0,
+  "friction": 0.6,
+  "stiffness": 50000000.0
+ },
+ "37": {
+  "name": "Skin/lips",
+  "density": 1100.0,
+  "friction": 0.9,
+  "stiffness": 100000.0
+ },
+ "39": {
+  "name": "Snow",
+  "density": 100.0,
+  "friction": 0.35,
+  "stiffness": 1000000.0
+ },
+ "41": {
+  "name": "Soil/mud",
+  "density": 1500.0,
+  "friction": 0.5,
+  "stiffness": 10000000.0
+ },
+ "43": {
+  "name": "Stone, natural",
+  "density": 2750.0,
+  "friction": 0.3,
+  "stiffness": 12000000000.0
+ },
+ "44": {
+  "name": "Stone, polished",
+  "density": 2750.0,
+  "friction": 0.3,
+  "stiffness": 12000000000.0
+ },
+ "46": {
+  "name": "Tile",
+  "density": 2500.0,
+  "friction": 0.6,
+  "stiffness": 83900000000.0
+ },
+ "47": {
+  "name": "Wallpaper",
+  "density": 925.0,
+  "friction": 0.2,
+  "stiffness": 3000000000.0
+ },
+ "48": {
+  "name": "Water",
+  "density": 1000.0,
+  "friction": 0.1,
+  "stiffness": null
+ },
+ "49": {
+  "name": "Wax",
+  "density": 900.0,
+  "friction": 0.3,
+  "stiffness": 200000000.0
+ },
+ "50": {
+  "name": "Whiteboard",
+  "density": 1200.0,
+  "friction": 0.2,
+  "stiffness": 5000000000.0
+ },
+ "51": {
+  "name": "Wicker",
+  "density": 700.0,
+  "friction": 0.27,
+  "stiffness": 17300000000.0
+ },
+ "52": {
+  "name": "Wood",
+  "density": 700.0,
+  "friction": 0.375,
+  "stiffness": 11000000000.0
+ },
+ "53": {
+  "name": "Wood, tree",
+  "density": 700.0,
+  "friction": 0.375,
+  "stiffness": 11000000000.0
+ },
+ "56": {
+  "name": "Asphalt",
+  "density": 2360.0,
+  "friction": 0.7,
+  "stiffness": 3000000000.0
+ },
+ "100": {
+  "name": "Foam",
+  "density": 30.0,
+  "friction": 0.7,
+  "stiffness": 20000.0
+ },
+ "101": {
+  "name": "Person",
+  "density": 1000.0,
+  "friction": 0.5,
+  "stiffness": 100000.0
+ },
+ "102": {
+  "name": "Upholstery",
+  "density": 300.0,
+  "friction": 0.33,
+  "stiffness": 50000.0
+ }
+}
